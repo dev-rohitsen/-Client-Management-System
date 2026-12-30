@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: client-management-system
+    runtime: docker
+    plan: free
+    healthCheckPath: /health.php
+    envVars:
+      - key: CLOUDFLARE_ACCOUNT_ID
+        value: 0dbcbea290a6e9dcba8f629175c05f58
+      - key: CLOUDFLARE_D1_DATABASE_ID
+        value: 7ff3e593-e116-4d0d-beed-171efcd3a2a8
+      - key: CLOUDFLARE_D1_DATABASE_NAME
+        value: clientmanagementsystem
+      - key: CLOUDFLARE_API_TOKEN
+        sync: false

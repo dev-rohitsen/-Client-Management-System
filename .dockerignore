@@ -1,0 +1,7 @@
+.git
+.env
+.env.*
+!.env.example
+README.md
+render.yaml
+Client-Management-System/Client-Management-System/Client Management System/SQL File
